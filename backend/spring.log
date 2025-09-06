@@ -1,0 +1,169 @@
+2025-08-11 00:53:25 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h56m9s658ms369µs200ns).
+2025-08-11 00:54:54 INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-08-11 00:54:54 INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2025-08-11 00:54:54 INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2025-08-11 00:54:55 INFO  o.s.s.quartz.SchedulerFactoryBean - Shutting down Quartz Scheduler
+2025-08-11 00:54:55 INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2025-08-11 00:54:55 INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2025-08-11 00:54:55 INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2025-08-11 00:54:55 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-11 00:54:55 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-11 00:54:55 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-11 12:04:10 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-11 12:04:10 INFO  c.collabnest.CollabnestApplication - Starting CollabnestApplication using Java 21.0.5 with PID 20952 (D:\Final\day14\day13\Day12\backend\target\classes started by ranej in D:\Final\day14\day13\Day12\backend)
+2025-08-11 12:04:10 INFO  c.collabnest.CollabnestApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-11 12:04:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-11 12:04:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 97 ms. Found 12 JPA repository interfaces.
+2025-08-11 12:04:13 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-11 12:04:13 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-11 12:04:13 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-11 12:04:13 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2025-08-11 12:04:13 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-11 12:04:13 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2296 ms
+2025-08-11 12:04:13 INFO  com.collabnest.security.JwtUtils - Key pfRwON+PkE9ZRqd77LsBRCgXYBjmikYO73n+nNBixre9UJyAd4o3825UBagpqv4v Exp Time 86400000
+2025-08-11 12:04:13 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-11 12:04:13 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2025-08-11 12:04:13 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-11 12:04:13 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-11 12:04:13 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-11 12:04:14 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3fd5d679
+2025-08-11 12:04:14 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-11 12:04:14 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-11 12:04:15 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-11 12:04:16 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-11 12:04:17 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-11 12:04:18 WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-11 12:04:18 INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5a1c0bcc, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4f8eb97c, org.springframework.security.web.context.SecurityContextHolderFilter@61774805, org.springframework.security.web.header.HeaderWriterFilter@10982760, org.springframework.security.web.authentication.logout.LogoutFilter@442545ab, com.collabnest.security.JWTCustomFilter@7fd4e815, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1b2c513e, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4098ef14, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2799f9a, org.springframework.security.web.session.SessionManagementFilter@7cc742d, org.springframework.security.web.access.ExceptionTranslationFilter@2eab279, org.springframework.security.web.access.intercept.AuthorizationFilter@1bb1c6dd]
+2025-08-11 12:04:19 INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2025-08-11 12:04:19 INFO  o.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2025-08-11 12:04:19 INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2025-08-11 12:04:19 INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2025-08-11 12:04:19 INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2025-08-11 12:04:19 INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2025-08-11 12:04:19 INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2025-08-11 12:04:19 INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@68bbd5c2
+2025-08-11 12:04:19 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-11 12:04:19 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-11 12:04:19 INFO  o.s.s.quartz.SchedulerFactoryBean - Starting Quartz Scheduler now
+2025-08-11 12:04:19 INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2025-08-11 12:04:19 INFO  c.collabnest.CollabnestApplication - Started CollabnestApplication in 9.02 seconds (process running for 10.042)
+2025-08-11 12:06:53 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-11 12:06:53 INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-11 12:06:53 INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 55 ms
+2025-08-11 12:06:53 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2025-08-11 12:06:53 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-11 12:06:53 DEBUG o.s.s.w.s.SessionManagementFilter - Request requested invalid session id D4F8450FFAAB316C5522E12E6BFB9861
+2025-08-11 12:06:53 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2025-08-11 12:07:02 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2025-08-11 12:07:02 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-11 12:07:02 DEBUG o.s.s.w.s.SessionManagementFilter - Request requested invalid session id D4F8450FFAAB316C5522E12E6BFB9861
+2025-08-11 12:07:02 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2025-08-11 12:08:32 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2025-08-11 12:08:32 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-11 12:08:32 DEBUG o.s.s.w.s.SessionManagementFilter - Request requested invalid session id D4F8450FFAAB316C5522E12E6BFB9861
+2025-08-11 12:08:32 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2025-08-11 12:09:29 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2025-08-11 12:09:29 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-11 12:09:29 DEBUG o.s.s.w.s.SessionManagementFilter - Request requested invalid session id D4F8450FFAAB316C5522E12E6BFB9861
+2025-08-11 12:09:29 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2025-08-11 12:09:29 INFO  com.collabnest.security.JwtUtils - generate jwt token UsernamePasswordAuthenticationToken [Principal=com.collabnest.security.CustomUserDetails@79285d41, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_STUDENT]]
+2025-08-11 12:09:30 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/student/by-user/11
+2025-08-11 12:09:30 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/student/by-user/11
+2025-08-11 12:09:30 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/student/by-user/11
+2025-08-11 12:09:30 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/student/by-user/11
+2025-08-11 12:09:31 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/student/by-user/11
+2025-08-11 12:09:31 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/student/by-user/11
+2025-08-11 12:09:41 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/jobs
+2025-08-11 12:09:41 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/jobs
+2025-08-11 12:09:41 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/jobs
+2025-08-11 12:09:41 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/jobs
+2025-08-11 12:10:08 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/events
+2025-08-11 12:10:08 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/events
+2025-08-11 12:10:09 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/events
+2025-08-11 12:10:09 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/events
+2025-08-11 12:10:16 DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /api/payments/create-order
+2025-08-11 12:10:16 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-11 12:10:16 DEBUG o.s.security.web.FilterChainProxy - Secured OPTIONS /api/payments/create-order
+2025-08-11 12:10:16 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/payments/create-order
+2025-08-11 12:10:16 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/payments/create-order
+2025-08-11 12:10:45 DEBUG o.s.security.web.FilterChainProxy - Securing OPTIONS /api/payments/verify
+2025-08-11 12:10:45 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-11 12:10:45 DEBUG o.s.security.web.FilterChainProxy - Secured OPTIONS /api/payments/verify
+2025-08-11 12:10:46 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/payments/verify
+2025-08-11 12:10:46 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/payments/verify
+2025-08-11 12:11:06 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/events
+2025-08-11 12:11:06 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/events
+2025-08-11 12:11:06 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/events
+2025-08-11 12:11:06 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/events
+2025-08-11 12:12:21 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referrals/active-with-status/2
+2025-08-11 12:12:21 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referrals/active-with-status/2
+2025-08-11 12:12:22 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referrals/active-with-status/2
+2025-08-11 12:12:22 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referrals/active-with-status/2
+2025-08-11 12:12:30 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/student/by-user/11
+2025-08-11 12:12:30 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/student/by-user/11
+2025-08-11 12:12:30 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/student/by-user/11
+2025-08-11 12:12:30 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/student/by-user/11
+2025-08-11 12:12:45 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/referral-applications/apply/7/2
+2025-08-11 12:12:45 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/referral-applications/apply/7/2
+2025-08-11 12:12:49 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referrals/active-with-status/2
+2025-08-11 12:12:49 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referrals/active-with-status/2
+2025-08-11 12:12:49 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referrals/active-with-status/2
+2025-08-11 12:12:49 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referrals/active-with-status/2
+2025-08-11 12:12:51 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/student/by-user/11
+2025-08-11 12:12:51 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/student/by-user/11
+2025-08-11 12:12:51 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/student/by-user/11
+2025-08-11 12:12:51 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/student/by-user/11
+2025-08-11 12:13:07 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2025-08-11 12:13:07 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-11 12:13:07 DEBUG o.s.s.w.s.SessionManagementFilter - Request requested invalid session id D4F8450FFAAB316C5522E12E6BFB9861
+2025-08-11 12:13:07 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2025-08-11 12:13:07 INFO  com.collabnest.security.JwtUtils - generate jwt token UsernamePasswordAuthenticationToken [Principal=com.collabnest.security.CustomUserDetails@42a7c24d, Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_ALUMNI]]
+2025-08-11 12:13:07 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/alumni/by-user/10
+2025-08-11 12:13:07 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/alumni/by-user/10
+2025-08-11 12:13:07 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/alumni/by-user/10
+2025-08-11 12:13:07 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/alumni/by-user/10
+2025-08-11 12:13:11 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/alumni/by-user/10
+2025-08-11 12:13:11 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/alumni/by-user/10
+2025-08-11 12:13:11 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/alumni/by-user/10
+2025-08-11 12:13:11 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/alumni/by-user/10
+2025-08-11 12:13:27 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/jobs/alumni/1
+2025-08-11 12:13:27 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/jobs/alumni/1
+2025-08-11 12:13:27 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/jobs/alumni/1
+2025-08-11 12:13:27 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/jobs/alumni/1
+2025-08-11 12:13:33 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referrals/alumni/1
+2025-08-11 12:13:33 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referrals/alumni/1
+2025-08-11 12:13:33 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referrals/alumni/1
+2025-08-11 12:13:33 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referrals/alumni/1
+2025-08-11 12:13:41 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referrals/alumni/1
+2025-08-11 12:13:41 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referrals/alumni/1
+2025-08-11 12:13:41 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referrals/alumni/1
+2025-08-11 12:13:41 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referrals/alumni/1
+2025-08-11 12:13:43 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referral-applications/referral/1/applicants
+2025-08-11 12:13:43 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referral-applications/referral/1/applicants
+2025-08-11 12:14:02 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referral-applications/referral/2/applicants
+2025-08-11 12:14:02 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referral-applications/referral/2/applicants
+2025-08-11 12:14:06 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referral-applications/referral/7/applicants
+2025-08-11 12:14:06 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referral-applications/referral/7/applicants
+2025-08-11 12:14:15 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/referral-applications/approve/16
+2025-08-11 12:14:15 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/referral-applications/approve/16
+2025-08-11 12:14:15 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/referral-applications/referral/7/applicants
+2025-08-11 12:14:15 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/referral-applications/referral/7/applicants
+2025-08-11 12:14:22 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/events
+2025-08-11 12:14:22 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/events
+2025-08-11 12:14:22 DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/events
+2025-08-11 12:14:22 DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/events
+2025-08-11 12:36:10 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m55s604ms225µs601ns).
+2025-08-11 14:04:27 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=43m45s717ms623µs500ns).
+2025-08-11 14:13:30 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m39s453ms968µs500ns).
+2025-08-11 14:28:08 DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register/student
+2025-08-11 14:28:08 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2025-08-11 14:28:08 DEBUG o.s.s.w.s.SessionManagementFilter - Request requested invalid session id D4F8450FFAAB316C5522E12E6BFB9861
+2025-08-11 14:28:08 DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register/student
+2025-08-11 14:48:27 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m26s253ms502µs299ns).
